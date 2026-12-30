@@ -1,1 +1,1 @@
-# WindMillJuTuiAdapter-spm
+# WindMillJuTuiAdapter
